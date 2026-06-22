@@ -1,0 +1,26 @@
+{
+  "name": "conversation-logger",
+  "version": "1.0.0",
+  "description": "客户交流记录 MCP 工具 — AI 帮你记录每一次客户沟通，飞书多维表格实时共享",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "conversation-logger": "./dist/index.js"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "setup-table": "node dist/setup.js"
+  },
+  "dependencies": {
+    "@larksuiteoapi/node-sdk": "^1.10.0",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "dotenv": "^16.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.5.0"
+  }
+}
